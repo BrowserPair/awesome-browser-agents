@@ -73,4 +73,4 @@ Broken links, stale descriptions and discontinued tools should be reported throu
 
 [BrowserPair organization](https://github.com/BrowserPair) · [Documentation](https://docs.browserpair.com/) · [Examples](https://github.com/BrowserPair/examples) · [Skills](https://github.com/BrowserPair/skills)
 
-BrowserPair has exactly two fixed permission modes, Standard and Developer. Both allow every website and tool; there are no per-site allow lists or category switches. This BrowserPair description was checked against current product sources on 7 November 2026; the third-party review date above is unchanged.
+BrowserPair has exactly two fixed permission modes, Standard and Developer. Both allow every website and tool; there are no per-site allow lists or category switches. This BrowserPair description was checked against current product documentation on 22 November 2026; the third-party review date above is unchanged. BrowserPair now offers optional agent-directed Skills rather than automatic site learning or a separate Decision Model. File upload and download are enabled by default in both modes and can be disabled separately by the account owner.
