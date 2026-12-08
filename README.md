@@ -21,6 +21,7 @@ Maintained by [BrowserPair](https://browserpair.com/). BrowserPair is included w
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Browser tools exposed through MCP | Give an MCP client structured browser interaction |
 | [agent-browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | Explore command-line browser control in an agent harness |
 | [BrowserPair](https://github.com/BrowserPair/browserpair) — maintained by this organization | Connects a user's existing Chrome through MCP and REST | Standard asks before sensitive operations; Developer adds no mode confirmations; immutable task confirmations and Chrome access remain; application source is private |
+| [Browser use Permission Layer](https://github.com/49Agents/browser-use-permission-layer) | Permission guardrail for browser-driving agents | Let safe steps run and require a person to approve steps that pay, send, delete, upload or accept terms |
 
 These projects can support different local, remote or existing-session configurations. Consult their current documentation; do not infer supported modes from the category alone.
 
