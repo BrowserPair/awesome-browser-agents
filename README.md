@@ -29,6 +29,7 @@ These projects can support different local, remote or existing-session configura
 | Project | What it offers | Why explore it |
 | --- | --- | --- |
 | [Playwright](https://github.com/microsoft/playwright) | Browser automation and end-to-end testing | Build repeatable tests, isolate browser contexts and inspect traces |
+| [Testence](https://github.com/kiselas/testence) | Agent skills and a pytest runner built on Playwright | Turn browser exploration into repeatable tests that compare UI results with API state |
 
 Agentic browser execution and deterministic test automation are related but different tasks. Model choice, retries, authentication, session ownership and outcome checks still need explicit design.
 
