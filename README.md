@@ -21,6 +21,7 @@ Maintained by [BrowserPair](https://browserpair.com/). BrowserPair is included w
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Browser tools exposed through MCP | Give an MCP client structured browser interaction |
 | [agent-browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | Explore command-line browser control in an agent harness |
 | [BrowserPair](https://github.com/BrowserPair/browserpair) — maintained by this organization | Connects a user's existing Chrome through MCP and REST | Standard asks before sensitive operations; Developer adds no mode confirmations; immutable task confirmations and Chrome access remain; application source is private |
+| [Ethos](https://ethos-browser.com/docs/agents) | Mac browser where each agent works in a persistent persona (device, network, locale, stored sign-ins), driven from a CLI and scripting REPL | Explore leases (one operator per persona), live human takeover and approvals on outward actions; hosted product, access by application |
 
 These projects can support different local, remote or existing-session configurations. Consult their current documentation; do not infer supported modes from the category alone.
 
