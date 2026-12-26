@@ -10,17 +10,18 @@ Maintained by [BrowserPair](https://browserpair.com/). BrowserPair is included w
 - [Automation foundations](#automation-foundations)
 - [Evaluation and benchmarks](#evaluation-and-benchmarks)
 - [Choosing an approach](#choosing-an-approach)
+- [BrowserPair in context](#browserpair-in-context)
 - [Contributing](#contributing)
 
 ## Agent frameworks and interfaces
 
 | Project | What it offers | Why explore it |
 | --- | --- | --- |
-| [Browser Use](https://github.com/browser-use/browser-use) | Browser-agent libraries and tooling | Build model-driven browser workflows in your own agent stack |
-| [Stagehand](https://github.com/browserbase/stagehand) | SDK for browser interaction and extraction | Combine agent reasoning with programmatic browser workflows |
-| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Browser tools exposed through MCP | Give an MCP client structured browser interaction |
-| [agent-browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | Explore command-line browser control in an agent harness |
-| [BrowserPair](https://github.com/BrowserPair/browserpair) — maintained by this organization | Connects a user's existing Chrome through MCP and REST | Standard asks before sensitive operations; Developer adds no mode confirmations; immutable task confirmations and Chrome access remain; application source is private |
+| [Browser Use](https://github.com/browser-use/browser-use) | Open-source Python browser agent and browser-control tooling | Explore model-driven workflows with a local browser or its hosted browser infrastructure |
+| [Stagehand](https://github.com/browserbase/stagehand) | SDK for browser interaction and structured extraction | Combine model-guided and programmatic browser workflows, including persistent sessions |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Playwright browser tools exposed through MCP | Give an MCP client structured accessibility-based browser interaction |
+| [agent-browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | Control a browser through shell commands and compact page snapshots |
+| [BrowserPair](https://github.com/BrowserPair/browserpair) — maintained by this organization | Connects an AI agent to a user's paired Chrome profile through MCP or REST; also supports managed tasks with a configured Agent Model | Work in the browser profile already in use with durable tasks, bounded authority and outcome verification; application source is private |
 
 These projects can support different local, remote or existing-session configurations. Consult their current documentation; do not infer supported modes from the category alone.
 
@@ -28,7 +29,8 @@ These projects can support different local, remote or existing-session configura
 
 | Project | What it offers | Why explore it |
 | --- | --- | --- |
-| [Playwright](https://github.com/microsoft/playwright) | Browser automation and end-to-end testing | Build repeatable tests, isolate browser contexts and inspect traces |
+| [Playwright](https://github.com/microsoft/playwright) | Browser automation and end-to-end testing | Build repeatable tests, isolate browser contexts and inspect traces across Chromium, Firefox and WebKit |
+| [Playwright CLI](https://github.com/microsoft/playwright-cli) | Command-line interface for common Playwright actions | Use shell-based browser actions and agent skills alongside code and tests |
 
 Agentic browser execution and deterministic test automation are related but different tasks. Model choice, retries, authentication, session ownership and outcome checks still need explicit design.
 
@@ -37,7 +39,8 @@ Agentic browser execution and deterministic test automation are related but diff
 | Project | What it offers | Why explore it |
 | --- | --- | --- |
 | [BrowserGym](https://github.com/ServiceNow/BrowserGym) | Gym-style environments and integrations for browser-task evaluation | Run agents against repeatable task environments |
-| [WebArena](https://github.com/web-arena-x/webarena) | A realistic web environment for autonomous-agent research | Study multi-step tasks and outcome-based evaluation |
+| [WebArena](https://github.com/web-arena-x/webarena) | Canonical benchmark implementation of a realistic web environment for autonomous-agent research | Reproduce benchmark results; its maintainers recommend AgentLab for broader experiments |
+| [AgentLab](https://github.com/ServiceNow/AgentLab) | Experiment framework for developing and evaluating web agents | Run reproducible experiments with BrowserGym and its benchmark integrations |
 
 A benchmark result does not guarantee reliability on a live production site. Account state, task ambiguity, dynamic UI, permissions and external effects can change the outcome.
 
@@ -53,6 +56,16 @@ Ask these questions before choosing a tool:
 6. **Where does data go?** Inspect page observations, model providers, logs and retention.
 7. **How will it be evaluated?** Use repeatable tasks plus real-world checks relevant to your workflow.
 
+## BrowserPair in context
+
+BrowserPair pairs with a Chrome profile you already use. Choose a [connected AI app](https://docs.browserpair.com/connect-ai-app) or a [managed task](https://docs.browserpair.com/managed-tasks) with your configured Agent Model. Connected clients provide their own planning; managed tasks use the configured Agent Model. The [Remote MCP](https://docs.browserpair.com/remote-mcp) and [REST API](https://docs.browserpair.com/rest-api) guides describe the integration contracts. The available MCP tools depend on the connection type.
+
+BrowserPair has two fixed, account-wide modes: **Standard** requests confirmation for sensitive operations; **Developer** adds no mode-based confirmations. Neither removes required task confirmations, browser ownership checks, Chrome site access restrictions or safe recovery after uncertain effects. Neither mode imposes a BrowserPair website allowlist or mode-specific capability list. File upload and download are separate account settings, enabled by default in both modes. See [Permissions](https://docs.browserpair.com/permissions), [Developer mode](https://docs.browserpair.com/developer-mode) and [Task semantics](https://docs.browserpair.com/task-semantics).
+
+Tasks normally run in dedicated Chrome tabs in the background. Keep the paired browser online; a site may require human approval, site access or manual input. Optional [Skills](https://docs.browserpair.com/skills-guide) describe reusable workflows but grant no additional browser authority. External MCP and REST observations do not disclose protected categories, even in Developer mode. Review [Sensitive access](https://docs.browserpair.com/sensitive-access) and [Browser sessions and data flow](https://docs.browserpair.com/browser-session-data-flow) before working with private accounts.
+
+[Current pricing](https://browserpair.com/pricing/) · [Official integration recipes](https://github.com/BrowserPair/browserpair-integrations) · [Compare approaches](https://docs.browserpair.com/compare-browser-automation)
+
 ## Contributing
 
 Suggest a resource through an Issue or pull request. Include:
@@ -67,14 +80,8 @@ We prefer maintained projects with usable documentation and a distinct role. No 
 
 ## Maintenance
 
-Initial source review: 23 October 2026, using first-party repositories and documentation. This records a documentation review, not hands-on testing of every tool. Features, licenses and costs can change; follow each project's current terms.
+Source review refreshed 26 December 2026 against first-party GitHub repositories and public documentation. Repository availability and descriptions were checked; this is not hands-on testing or a comparative performance or security audit. Features, licenses and costs can change; consult each project's current terms.
 
 Broken links, stale descriptions and discontinued tools should be reported through Issues.
 
 [BrowserPair organization](https://github.com/BrowserPair) · [Documentation](https://docs.browserpair.com/) · [Examples](https://github.com/BrowserPair/examples) · [Skills](https://github.com/BrowserPair/skills)
-
-BrowserPair has exactly two fixed permission modes, Standard and Developer. Neither mode imposes a BrowserPair website allowlist or a mode-specific capability list. Actual MCP tools depend on the connection; Chrome protected pages, host permissions, managed policy, browser scope and task intent still apply. There are no per-site allow lists or category switches. This BrowserPair description was checked against current product documentation on 4 December 2026; the third-party review date above is unchanged. BrowserPair offers optional agent-directed Skills. Actual MCP tool availability varies by connection type. File upload and download are enabled by default in both modes and can be disabled separately by the account owner.
-
-[Current BrowserPair pricing](https://browserpair.com/pricing/) · [Official integration packages](https://github.com/BrowserPair/browserpair-integrations). BrowserPair normally works in its task tabs in the background so you can continue using Chrome. A task may need you to grant site access, approve an operation or enter information yourself. Keep the paired browser online; do not assume every page works unattended.
-
-External MCP and REST observation APIs do not disclose protected categories, even in Developer mode. Complete required sensitive user steps in Chrome. See [Sensitive access](https://docs.browserpair.com/sensitive-access).
